@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://briefready-backend-6zv8.onrender.com/api/:path*"
+    }
+  ]
+}
