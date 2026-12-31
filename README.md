@@ -7,8 +7,8 @@ BriefReady turns messy WhatsApp, email, or DM client messages into a **quote-ver
 ---
 
 ## Live Links
-- **Frontend (Vercel):** `https://TUMHARA-VERCEL-LINK.vercel.app`
-- **Backend API (Render):** `https://TUMHARA-RENDER-LINK.onrender.com`
+- **Frontend (Vercel):** `https://briefready-eight-phi.vercel.app/`
+- **Backend API (Render):** ` https://briefready-backend-6zv8.onrender.com`
 - **Health Check:** `/api/health`
 
 *(Deploy hone ke baad upar ke dono placeholder links replace kar dena.)*
